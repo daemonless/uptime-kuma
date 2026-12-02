@@ -7,12 +7,12 @@
 # Uptime Kuma - Self-hosted monitoring tool
 # Multi-stage build: compile with npm, run with node + chromium
 
-ARG BASE_VERSION=15-latest
+ARG BASE_VERSION=15.1-latest
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 
 # Build dependencies (including C compiler for native modules like sqlite3)
 RUN pkg update && pkg install -y \
-    node22 npm-node22 git-lite python3 \
+    node24 npm-node24 git-lite python3 \
     gmake pkgconf sqlite3 FreeBSD-clang FreeBSD-toolchain FreeBSD-clibs-dev && \
     pkg clean -ay && rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
@@ -39,7 +39,7 @@ RUN sed -i '' "s/process.platform === 'linux'/process.platform === 'freebsd'/" \
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
-ARG PACKAGES="node22 chromium"
+ARG PACKAGES="node24 chromium"
 ARG UPSTREAM_URL="https://api.github.com/repos/louislam/uptime-kuma/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
 ARG HEALTHCHECK_ENDPOINT="http://localhost:3001/api/entry-page"
