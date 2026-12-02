@@ -18,12 +18,8 @@ Self-hosted uptime monitoring tool with a beautiful dashboard, status pages, and
 | **Source** | [https://github.com/louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) |
 | **Website** | [https://uptime.kuma.pet/](https://uptime.kuma.pet/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -473,6 +469,14 @@ allow.raw_sockets
 ```
 
 Save the files above, then run `appjail-director up`.
+
+### Fjord
+
+Install and manage **Uptime Kuma** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install uptime-kuma
+```
 Open `http://<server>:3001` from another machine (the server's own browser can't use a published port).
 
 ## Parameters
@@ -507,9 +511,14 @@ Open `http://<server>:3001` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `3001` | TCP | Web UI |
 
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
-**Base:** FreeBSD 15
+**Base:** FreeBSD 15.1
 
 ---
 
