@@ -69,9 +69,22 @@ LABEL org.opencontainers.image.title="{{ title }}" \
       io.daemonless.healthcheck-url="${HEALTHCHECK_ENDPOINT}" \
       io.daemonless.packages="${PACKAGES}"
 
-# Runtime dependencies
+# Runtime dependencies (fall back to daemonless/build-tools screenshot bundle
+# if www/chromium is temporarily absent from FreeBSD's latest pkg repo)
 RUN pkg update && \
+    if ! pkg rquery '%n' chromium | grep -qx chromium; then \
+        echo "chromium missing from FreeBSD repo; falling back to daemonless/build-tools"; \
+        BT_URL=$(fetch -qo - https://api.github.com/repos/daemonless/build-tools/releases/latest | \
+            jq -r '.assets[] | select(.name | test("^freebsd-15\\.1-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' | head -n 1) && \
+        test -n "${BT_URL}" && \
+        mkdir -p /tmp/bt /usr/local/etc/pkg/repos && \
+        fetch -qo - "${BT_URL}" | tar -xzf - -C /tmp/bt && \
+        pkg repo /tmp/bt && \
+        printf 'build-tools: { url: "file:///tmp/bt", enabled: yes, priority: 0 }\n' > /usr/local/etc/pkg/repos/build-tools.conf && \
+        pkg update -r build-tools; \
+    fi && \
     pkg install -y ${PACKAGES} && \
+    rm -rf /tmp/bt /usr/local/etc/pkg/repos/build-tools.conf && \
     pkg clean -ay && \
     rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
