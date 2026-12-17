@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T13:38:18Z",
+  "generated": "2026-12-17T17:34:24Z",
   "image": "uptime-kuma",
   "tags": {
     "latest": {
       "app_version": "2.5.13",
       "arch": "amd64",
-      "generated": "2026-12-02T13:36:27Z",
+      "generated": "2026-12-17T17:32:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -84,7 +84,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -203,7 +203,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -331,7 +331,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -369,7 +369,7 @@
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
@@ -485,7 +485,7 @@
               "MIT"
             ],
             "name": "fontconfig",
-            "version": "2.18.3_1,1"
+            "version": "2.18.4,1"
           },
           {
             "licenses": [
@@ -581,14 +581,14 @@
               "LGPL20+"
             ],
             "name": "gstreamer1",
-            "version": "1.28.9"
+            "version": "1.28.10"
           },
           {
             "licenses": [
               "LGPL20"
             ],
             "name": "gstreamer1-plugins",
-            "version": "1.28.9_1"
+            "version": "1.28.10"
           },
           {
             "licenses": [
@@ -609,14 +609,14 @@
               "MIT"
             ],
             "name": "harfbuzz",
-            "version": "15.0.0_1"
+            "version": "15.2.0_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "harfbuzz-icu",
-            "version": "15.0.0"
+            "version": "15.2.0"
           },
           {
             "licenses": [
@@ -635,11 +635,10 @@
           },
           {
             "licenses": [
-              "MIT",
-              "GPLv2+"
+              "GPL-2.0-or-later"
             ],
             "name": "hwdata",
-            "version": "0.413,1"
+            "version": "0.414,1"
           },
           {
             "licenses": [
@@ -692,7 +691,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -713,7 +712,7 @@
               "LGPL20+"
             ],
             "name": "lame",
-            "version": "4.0_1"
+            "version": "4.1"
           },
           {
             "licenses": [
@@ -727,7 +726,7 @@
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.3.0"
+            "version": "4.3.1"
           },
           {
             "licenses": [
@@ -981,7 +980,7 @@
               "GPLv2+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4_1"
+            "version": "1.12.5"
           },
           {
             "licenses": [
@@ -997,7 +996,7 @@
               "GPLv2"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
@@ -1183,7 +1182,7 @@
               "MIT"
             ],
             "name": "libxkbcommon",
-            "version": "1.13.2_1"
+            "version": "1.13.3"
           },
           {
             "licenses": [
@@ -1211,7 +1210,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.4_1"
+            "version": "9.5.0"
           },
           {
             "licenses": [
@@ -1244,7 +1243,7 @@
               "MIT"
             ],
             "name": "mesa-libs",
-            "version": "26.2.2_1"
+            "version": "26.2.2_2"
           },
           {
             "licenses": [
@@ -1265,21 +1264,21 @@
               "LGPL21"
             ],
             "name": "mpg123",
-            "version": "1.33.7_1"
+            "version": "1.34.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "nbytes",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -1335,14 +1334,14 @@
               "MPL20"
             ],
             "name": "nss",
-            "version": "3.134_1"
+            "version": "3.135"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -1371,7 +1370,7 @@
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
@@ -1386,7 +1385,7 @@
               "GPLv2+"
             ],
             "name": "pciids",
-            "version": "20261115"
+            "version": "20261210"
           },
           {
             "licenses": [
@@ -1450,7 +1449,7 @@
               "LGPL21"
             ],
             "name": "pulseaudio",
-            "version": "17.0_7"
+            "version": "17.0_8"
           },
           {
             "licenses": [
@@ -1465,7 +1464,7 @@
               "APACHE20"
             ],
             "name": "py312-packaging",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "licenses": [
@@ -1480,7 +1479,7 @@
               "LGPL21"
             ],
             "name": "py312-pygobject",
-            "version": "3.58.0"
+            "version": "3.58.1"
           },
           {
             "licenses": [
@@ -1494,7 +1493,7 @@
               "LGPL21"
             ],
             "name": "pygobject-common",
-            "version": "3.58.0"
+            "version": "3.58.1"
           },
           {
             "licenses": [
@@ -1508,7 +1507,7 @@
               "BSD3CLAUSE"
             ],
             "name": "re2",
-            "version": "20251105"
+            "version": "20261208"
           },
           {
             "licenses": [
@@ -1530,7 +1529,7 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.1"
+            "version": "5.4.1"
           },
           {
             "licenses": [
@@ -1566,21 +1565,21 @@
               "NCSA"
             ],
             "name": "spirv-llvm-translator-llvm19",
-            "version": "19.1.24"
+            "version": "19.1.25"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "spirv-tools",
-            "version": "2026.4"
+            "version": "2026.5"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -1658,7 +1657,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -2592,7 +2591,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "name": "cors",
@@ -4485,7 +4484,7 @@
           {
             "name": "PyGObject",
             "purl": "",
-            "version": "3.58.0"
+            "version": "3.58.1"
           },
           {
             "name": "example",
@@ -4495,7 +4494,7 @@
           {
             "name": "packaging",
             "purl": "",
-            "version": "26.3"
+            "version": "26.4"
           },
           {
             "name": "pycairo",
