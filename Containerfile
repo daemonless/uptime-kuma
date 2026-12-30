@@ -7,7 +7,7 @@
 # Uptime Kuma - Self-hosted monitoring tool
 # Multi-stage build: compile with npm, run with node + chromium
 
-ARG BASE_VERSION=15.1-latest
+ARG BASE_VERSION=15-latest
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 
 # Build dependencies (including C compiler for native modules like sqlite3)
@@ -18,8 +18,9 @@ RUN pkg update && pkg install -y \
 
 # Get latest release version
 ARG UPTIME_KUMA_VERSION=""
-RUN if [ -z "${UPTIME_KUMA_VERSION}" ]; then \
-        UPTIME_KUMA_VERSION=$(fetch -qo - "https://api.github.com/repos/louislam/uptime-kuma/releases/latest" | jq -r '.tag_name'); \
+RUN --mount=type=secret,id=github_token \
+    if [ -z "${UPTIME_KUMA_VERSION}" ]; then \
+        UPTIME_KUMA_VERSION=$(daemonless fetch --jq '.tag_name' "https://api.github.com/repos/louislam/uptime-kuma/releases/latest"); \
     fi && \
     echo "Building Uptime Kuma ${UPTIME_KUMA_VERSION}" && \
     git clone --depth 1 --branch "${UPTIME_KUMA_VERSION}" \
@@ -28,8 +29,13 @@ RUN if [ -z "${UPTIME_KUMA_VERSION}" ]; then \
 
 WORKDIR /app/uptime-kuma
 
-# Install and build (skip git checkout from npm run setup - we already have the right version)
-RUN npm ci --omit dev && npm run download-dist
+# Install and build (skip git checkout from npm run setup - we already have the right version).
+# Patch node-addon-api <5 static_cast<napi_typedarray_type>(-1) rejected by Clang 21 on FreeBSD 15.2.
+RUN npm ci --omit dev --omit optional --ignore-scripts && \
+    find node_modules -name napi.h -exec sed -i '' \
+        's/static_cast<napi_typedarray_type>(-1)/static_cast<napi_typedarray_type>(15)/g' {} + && \
+    npm rebuild && \
+    npm run download-dist
 
 # Patch Playwright for FreeBSD compatibility
 RUN sed -i '' "s/process.platform === 'linux'/process.platform === 'freebsd'/" \
@@ -55,7 +61,7 @@ LABEL org.opencontainers.image.title="Uptime Kuma" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Monitoring" \
       io.daemonless.port="3001" \
       io.daemonless.volumes="/config" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
@@ -66,11 +72,12 @@ LABEL org.opencontainers.image.title="Uptime Kuma" \
 
 # Runtime dependencies (fall back to daemonless/build-tools screenshot bundle
 # if www/chromium is temporarily absent from FreeBSD's latest pkg repo)
-RUN pkg update && \
+RUN --mount=type=secret,id=github_token \
+    pkg update && \
     if ! pkg rquery '%n' chromium | grep -qx chromium; then \
         echo "chromium missing from FreeBSD repo; falling back to daemonless/build-tools"; \
-        BT_URL=$(fetch -qo - https://api.github.com/repos/daemonless/build-tools/releases/latest | \
-            jq -r '.assets[] | select(.name | test("^freebsd-15\\.1-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' | head -n 1) && \
+        BT_URL=$(daemonless fetch --jq '.assets[] | select(.name | test("^freebsd-15(\\.[0-9]+)?-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' \
+            https://api.github.com/repos/daemonless/build-tools/releases/latest | head -n 1) && \
         test -n "${BT_URL}" && \
         mkdir -p /tmp/bt /usr/local/etc/pkg/repos && \
         fetch -qo - "${BT_URL}" | tar -xzf - -C /tmp/bt && \
