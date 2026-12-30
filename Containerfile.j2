@@ -22,8 +22,13 @@ RUN if [ -z "${UPTIME_KUMA_VERSION}" ]; then \
 
 WORKDIR /app/uptime-kuma
 
-# Install and build (skip git checkout from npm run setup - we already have the right version)
-RUN npm ci --omit dev && npm run download-dist
+# Install and build (skip git checkout from npm run setup - we already have the right version).
+# Patch node-addon-api <5 static_cast<napi_typedarray_type>(-1) rejected by Clang 21 on FreeBSD 15.2.
+RUN npm ci --omit dev --ignore-scripts && \
+    find node_modules -name napi.h -exec sed -i '' \
+        's/static_cast<napi_typedarray_type>(-1)/static_cast<napi_typedarray_type>(15)/g' {} + && \
+    npm rebuild && \
+    npm run download-dist
 
 # Patch Playwright for FreeBSD compatibility
 RUN sed -i '' "s/process.platform === 'linux'/process.platform === 'freebsd'/" \
