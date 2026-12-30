@@ -7,7 +7,7 @@
 # Uptime Kuma - Self-hosted monitoring tool
 # Multi-stage build: compile with npm, run with node + chromium
 
-ARG BASE_VERSION=15.1-latest
+ARG BASE_VERSION=15-latest
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION} AS builder
 
 # Build dependencies (including C compiler for native modules like sqlite3)
@@ -55,7 +55,7 @@ LABEL org.opencontainers.image.title="Uptime Kuma" \
       org.opencontainers.image.licenses="MIT" \
       org.opencontainers.image.vendor="daemonless" \
       org.opencontainers.image.authors="daemonless" \
-      io.daemonless.category="Utilities" \
+      io.daemonless.category="Monitoring" \
       io.daemonless.port="3001" \
       io.daemonless.volumes="/config" \
       io.daemonless.arch="${FREEBSD_ARCH}" \
@@ -70,7 +70,7 @@ RUN pkg update && \
     if ! pkg rquery '%n' chromium | grep -qx chromium; then \
         echo "chromium missing from FreeBSD repo; falling back to daemonless/build-tools"; \
         BT_URL=$(fetch -qo - https://api.github.com/repos/daemonless/build-tools/releases/latest | \
-            jq -r '.assets[] | select(.name | test("^freebsd-15\\.1-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' | head -n 1) && \
+            jq -r '.assets[] | select(.name | test("^freebsd-15(\\.[0-9]+)?-screenshot-.*\\.tar\\.gz$")) | .browser_download_url' | head -n 1) && \
         test -n "${BT_URL}" && \
         mkdir -p /tmp/bt /usr/local/etc/pkg/repos && \
         fetch -qo - "${BT_URL}" | tar -xzf - -C /tmp/bt && \
