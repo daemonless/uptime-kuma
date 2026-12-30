@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T17:34:24Z",
+  "generated": "2026-12-30T23:55:42Z",
   "image": "uptime-kuma",
   "tags": {
     "latest": {
-      "app_version": "2.5.13",
+      "app_version": "2.5.14",
       "arch": "amd64",
-      "generated": "2026-12-17T17:32:03Z",
+      "generated": "2026-12-30T23:53:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -14,252 +14,245 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-audit-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-blocklist",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-bzip2-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-certctl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs-lib32",
-            "version": "15.1p4"
-          },
-          {
-            "licenses": [
-              "CDDL-1.0"
-            ],
-            "name": "FreeBSD-ctf-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-devmatch",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD-3-Clause"
             ],
             "name": "FreeBSD-dhclient",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-fetch",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libbsdstat",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libcasper",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libexecinfo",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libmagic",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libucl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-locales",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-mtree",
-            "version": "15.1p2"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ncurses-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-rc",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-resolvconf",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-tcpd",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ufs-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-xz-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "Zlib"
             ],
             "name": "FreeBSD-zlib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-zstd-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
@@ -348,7 +341,7 @@
               "MPL11"
             ],
             "name": "chromium",
-            "version": "158.0.8127.36_1"
+            "version": "159.0.8154.112"
           },
           {
             "licenses": [
@@ -378,6 +371,13 @@
             ],
             "name": "cups",
             "version": "2.4.20_2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
           },
           {
             "licenses": [
@@ -440,7 +440,7 @@
               "MIT"
             ],
             "name": "ebur128",
-            "version": "0.1.11"
+            "version": "0.1.11_1"
           },
           {
             "licenses": [
@@ -581,7 +581,7 @@
               "LGPL20+"
             ],
             "name": "gstreamer1",
-            "version": "1.28.10"
+            "version": "1.28.10_1"
           },
           {
             "licenses": [
@@ -684,7 +684,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.2.1_1"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -965,7 +965,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -988,7 +988,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -1046,21 +1046,21 @@
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp3",
-            "version": "1.19.0"
+            "version": "1.20.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libngtcp2",
-            "version": "1.26.0"
+            "version": "1.27.0"
           },
           {
             "licenses": [
@@ -1088,14 +1088,14 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -1278,7 +1278,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.24.0"
+            "version": "24.24.0_1"
           },
           {
             "licenses": [
@@ -1299,7 +1299,7 @@
               "OFL11"
             ],
             "name": "noto-sans-mono",
-            "version": "2.014_1"
+            "version": "2.015"
           },
           {
             "licenses": [
@@ -1385,14 +1385,14 @@
               "GPLv2+"
             ],
             "name": "pciids",
-            "version": "20261210"
+            "version": "20261220"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -1421,14 +1421,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
@@ -1529,14 +1529,14 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.4.1"
+            "version": "5.5.0"
           },
           {
             "licenses": [
               "ISCL"
             ],
             "name": "sndio",
-            "version": "1.10.0_1"
+            "version": "1.11.0"
           },
           {
             "licenses": [
@@ -1664,96 +1664,6 @@
         "java": [],
         "node": [
           {
-            "name": "1to2",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "@aws-sdk/core",
-            "purl": "",
-            "version": "3.981.0"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-cognito-identity",
-            "purl": "",
-            "version": "3.972.83"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-env",
-            "purl": "",
-            "version": "3.972.84"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-http",
-            "purl": "",
-            "version": "3.972.86"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-ini",
-            "purl": "",
-            "version": "3.973.30"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-login",
-            "purl": "",
-            "version": "3.972.92"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-node",
-            "purl": "",
-            "version": "3.972.97"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-process",
-            "purl": "",
-            "version": "3.972.84"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-sso",
-            "purl": "",
-            "version": "3.973.28"
-          },
-          {
-            "name": "@aws-sdk/credential-provider-web-identity",
-            "purl": "",
-            "version": "3.972.90"
-          },
-          {
-            "name": "@aws-sdk/credential-providers",
-            "purl": "",
-            "version": "3.1169.0"
-          },
-          {
-            "name": "@aws-sdk/nested-clients",
-            "purl": "",
-            "version": "3.998.3"
-          },
-          {
-            "name": "@aws-sdk/signature-v4-multi-region",
-            "purl": "",
-            "version": "3.996.52"
-          },
-          {
-            "name": "@aws-sdk/token-providers",
-            "purl": "",
-            "version": "3.1166.0"
-          },
-          {
-            "name": "@aws-sdk/types",
-            "purl": "",
-            "version": "3.975.1"
-          },
-          {
-            "name": "@aws-sdk/xml-builder",
-            "purl": "",
-            "version": "3.972.43"
-          },
-          {
-            "name": "@aws/lambda-invoke-store",
-            "purl": "",
-            "version": "0.3.0"
-          },
-          {
             "name": "@azure-rest/core-client",
             "purl": "",
             "version": "2.7.0"
@@ -1821,7 +1731,7 @@
           {
             "name": "@azure/msal-browser",
             "purl": "",
-            "version": "5.29.1"
+            "version": "5.31.1"
           },
           {
             "name": "@azure/msal-common",
@@ -1832,11 +1742,6 @@
             "name": "@azure/msal-node",
             "purl": "",
             "version": "5.6.0"
-          },
-          {
-            "name": "@gar/promisify",
-            "purl": "",
-            "version": "1.1.3"
           },
           {
             "name": "@grpc/grpc-js",
@@ -1879,11 +1784,6 @@
             "version": "1.0.11"
           },
           {
-            "name": "@mongodb-js/saslprep",
-            "purl": "",
-            "version": "1.6.3"
-          },
-          {
             "name": "@my-scope/package-a",
             "purl": "",
             "version": "0.0.0"
@@ -1912,21 +1812,6 @@
             "name": "@nodable/entities",
             "purl": "",
             "version": "2.2.0"
-          },
-          {
-            "name": "@npmcli/fs",
-            "purl": "",
-            "version": "1.1.1"
-          },
-          {
-            "name": "@npmcli/move-file",
-            "purl": "",
-            "version": "1.1.2"
-          },
-          {
-            "name": "@pkgjs/parseargs",
-            "purl": "",
-            "version": "0.11.0"
           },
           {
             "name": "@protobufjs/aspromise",
@@ -2024,36 +1909,6 @@
             "version": "5.6.0"
           },
           {
-            "name": "@smithy/core",
-            "purl": "",
-            "version": "3.40.0"
-          },
-          {
-            "name": "@smithy/credential-provider-imds",
-            "purl": "",
-            "version": "4.5.2"
-          },
-          {
-            "name": "@smithy/fetch-http-handler",
-            "purl": "",
-            "version": "5.8.1"
-          },
-          {
-            "name": "@smithy/node-http-handler",
-            "purl": "",
-            "version": "4.14.2"
-          },
-          {
-            "name": "@smithy/signature-v4",
-            "purl": "",
-            "version": "5.7.5"
-          },
-          {
-            "name": "@smithy/types",
-            "purl": "",
-            "version": "4.20.0"
-          },
-          {
             "name": "@socket.io/component-emitter",
             "purl": "",
             "version": "3.1.2"
@@ -2069,11 +1924,6 @@
             "version": "0.6.0"
           },
           {
-            "name": "@tootallnate/once",
-            "purl": "",
-            "version": "1.1.2"
-          },
-          {
             "name": "@types/accepts",
             "purl": "",
             "version": "1.3.7"
@@ -2081,7 +1931,7 @@
           {
             "name": "@types/body-parser",
             "purl": "",
-            "version": "1.19.6"
+            "version": "2.2.0"
           },
           {
             "name": "@types/connect",
@@ -2136,7 +1986,7 @@
           {
             "name": "@types/koa",
             "purl": "",
-            "version": "2.15.2"
+            "version": "2.15.3"
           },
           {
             "name": "@types/koa-compose",
@@ -2216,22 +2066,12 @@
           {
             "name": "accepts",
             "purl": "",
-            "version": "1.3.8"
+            "version": "1.3.9"
           },
           {
             "name": "agent-base",
             "purl": "",
             "version": "6.0.2"
-          },
-          {
-            "name": "agentkeepalive",
-            "purl": "",
-            "version": "4.6.0"
-          },
-          {
-            "name": "aggregate-error",
-            "purl": "",
-            "version": "3.1.0"
           },
           {
             "name": "anafanafo",
@@ -2379,11 +2219,6 @@
             "version": "1.0.0"
           },
           {
-            "name": "bowser",
-            "purl": "",
-            "version": "2.15.0"
-          },
-          {
             "name": "brace-expansion",
             "purl": "",
             "version": "1.1.22"
@@ -2417,11 +2252,6 @@
             "name": "bytes",
             "purl": "",
             "version": "3.1.2"
-          },
-          {
-            "name": "cacache",
-            "purl": "",
-            "version": "15.3.0"
           },
           {
             "name": "cacheable-lookup",
@@ -2477,11 +2307,6 @@
             "name": "chroma-js",
             "purl": "",
             "version": "2.4.2"
-          },
-          {
-            "name": "clean-stack",
-            "purl": "",
-            "version": "2.2.0"
           },
           {
             "name": "cliui",
@@ -2611,7 +2436,7 @@
           {
             "name": "cross-spawn",
             "purl": "",
-            "version": "7.0.6"
+            "version": "7.1.2"
           },
           {
             "name": "css-color-converter",
@@ -2769,11 +2594,6 @@
             "version": "2.0.3"
           },
           {
-            "name": "encoding",
-            "purl": "",
-            "version": "0.1.14"
-          },
-          {
             "name": "encoding-sniffer",
             "purl": "",
             "version": "0.2.1"
@@ -2786,7 +2606,7 @@
           {
             "name": "engine.io",
             "purl": "",
-            "version": "6.6.11"
+            "version": "6.6.13"
           },
           {
             "name": "engine.io-client",
@@ -2802,16 +2622,6 @@
             "name": "entities",
             "purl": "",
             "version": "4.5.0"
-          },
-          {
-            "name": "env-paths",
-            "purl": "",
-            "version": "2.2.1"
-          },
-          {
-            "name": "err-code",
-            "purl": "",
-            "version": "2.0.3"
           },
           {
             "name": "es-define-property",
@@ -2916,7 +2726,7 @@
           {
             "name": "form-data",
             "purl": "",
-            "version": "4.0.6"
+            "version": "4.0.7"
           },
           {
             "name": "form-data-encoder",
@@ -3019,11 +2829,6 @@
             "version": "13.0.0"
           },
           {
-            "name": "graceful-fs",
-            "purl": "",
-            "version": "4.2.12"
-          },
-          {
             "name": "has-symbols",
             "purl": "",
             "version": "1.1.0"
@@ -3081,7 +2886,7 @@
           {
             "name": "http-proxy-agent",
             "purl": "",
-            "version": "4.0.1"
+            "version": "7.0.2"
           },
           {
             "name": "http2-wrapper",
@@ -3099,11 +2904,6 @@
             "version": "5.0.1"
           },
           {
-            "name": "humanize-ms",
-            "purl": "",
-            "version": "1.2.1"
-          },
-          {
             "name": "iconv-lite",
             "purl": "",
             "version": "0.4.24"
@@ -3112,21 +2912,6 @@
             "name": "ieee754",
             "purl": "",
             "version": "1.2.1"
-          },
-          {
-            "name": "imurmurhash",
-            "purl": "",
-            "version": "0.1.4"
-          },
-          {
-            "name": "indent-string",
-            "purl": "",
-            "version": "4.0.0"
-          },
-          {
-            "name": "infer-owner",
-            "purl": "",
-            "version": "1.0.4"
           },
           {
             "name": "inflight",
@@ -3146,7 +2931,7 @@
           {
             "name": "ip-address",
             "purl": "",
-            "version": "10.7.6"
+            "version": "10.7.7"
           },
           {
             "name": "ipaddr.js",
@@ -3172,11 +2957,6 @@
             "name": "is-inside-container",
             "purl": "",
             "version": "1.0.0"
-          },
-          {
-            "name": "is-lambda",
-            "purl": "",
-            "version": "1.0.1"
           },
           {
             "name": "is-property",
@@ -3384,11 +3164,6 @@
             "version": "3.1.0"
           },
           {
-            "name": "make-fetch-happen",
-            "purl": "",
-            "version": "9.1.0"
-          },
-          {
             "name": "marked",
             "purl": "",
             "version": "14.1.4"
@@ -3402,11 +3177,6 @@
             "name": "media-typer",
             "purl": "",
             "version": "0.3.0"
-          },
-          {
-            "name": "memory-pager",
-            "purl": "",
-            "version": "1.5.0"
           },
           {
             "name": "merge-descriptors",
@@ -3457,31 +3227,6 @@
             "name": "minipass",
             "purl": "",
             "version": "3.3.6"
-          },
-          {
-            "name": "minipass-collect",
-            "purl": "",
-            "version": "1.0.2"
-          },
-          {
-            "name": "minipass-fetch",
-            "purl": "",
-            "version": "1.4.1"
-          },
-          {
-            "name": "minipass-flush",
-            "purl": "",
-            "version": "1.0.7"
-          },
-          {
-            "name": "minipass-pipeline",
-            "purl": "",
-            "version": "1.2.4"
-          },
-          {
-            "name": "minipass-sized",
-            "purl": "",
-            "version": "1.0.3"
           },
           {
             "name": "minizlib",
@@ -3544,11 +3289,6 @@
             "version": "1.1.6"
           },
           {
-            "name": "nan",
-            "purl": "",
-            "version": "2.30.0"
-          },
-          {
             "name": "nanoid",
             "purl": "",
             "version": "3.3.20"
@@ -3561,7 +3301,7 @@
           {
             "name": "negotiator",
             "purl": "",
-            "version": "0.6.3"
+            "version": "0.6.5"
           },
           {
             "name": "net",
@@ -3587,11 +3327,6 @@
             "name": "node-fetch",
             "purl": "",
             "version": "2.7.0"
-          },
-          {
-            "name": "node-gyp",
-            "purl": "",
-            "version": "8.4.1"
           },
           {
             "name": "node-radius-utils",
@@ -3661,7 +3396,7 @@
           {
             "name": "object-inspect",
             "purl": "",
-            "version": "1.13.4"
+            "version": "1.14.0"
           },
           {
             "name": "oidc-token-hash",
@@ -3702,11 +3437,6 @@
             "name": "p-cancelable",
             "purl": "",
             "version": "3.0.0"
-          },
-          {
-            "name": "p-map",
-            "purl": "",
-            "version": "4.0.0"
           },
           {
             "name": "parse5",
@@ -3767,11 +3497,6 @@
             "name": "pg",
             "purl": "",
             "version": "8.11.6"
-          },
-          {
-            "name": "pg-cloudflare",
-            "purl": "",
-            "version": "1.4.1"
           },
           {
             "name": "pg-connection-string",
@@ -3852,16 +3577,6 @@
             "name": "prometheus-api-metrics",
             "purl": "",
             "version": "3.2.2"
-          },
-          {
-            "name": "promise-inflight",
-            "purl": "",
-            "version": "1.0.1"
-          },
-          {
-            "name": "promise-retry",
-            "purl": "",
-            "version": "2.0.1"
           },
           {
             "name": "promisify-child-process",
@@ -3982,11 +3697,6 @@
             "name": "responselike",
             "purl": "",
             "version": "3.0.0"
-          },
-          {
-            "name": "retry",
-            "purl": "",
-            "version": "0.12.0"
           },
           {
             "name": "rfdc",
@@ -4111,7 +3821,7 @@
           {
             "name": "socket.io-adapter",
             "purl": "",
-            "version": "2.5.8"
+            "version": "2.5.9"
           },
           {
             "name": "socket.io-client",
@@ -4126,17 +3836,12 @@
           {
             "name": "socks",
             "purl": "",
-            "version": "2.8.10"
+            "version": "2.8.11"
           },
           {
             "name": "socks-proxy-agent",
             "purl": "",
-            "version": "6.2.1"
-          },
-          {
-            "name": "sparse-bitfield",
-            "purl": "",
-            "version": "3.0.3"
+            "version": "8.0.5"
           },
           {
             "name": "split2",
@@ -4162,11 +3867,6 @@
             "name": "ssh2-sftp-client",
             "purl": "",
             "version": "12.0.1"
-          },
-          {
-            "name": "ssri",
-            "purl": "",
-            "version": "8.0.1"
           },
           {
             "name": "statuses",
@@ -4261,7 +3961,7 @@
           {
             "name": "tldts-core",
             "purl": "",
-            "version": "7.5.4"
+            "version": "7.6.6"
           },
           {
             "name": "toidentifier",
@@ -4306,22 +4006,12 @@
           {
             "name": "undici",
             "purl": "",
-            "version": "6.29.1"
+            "version": "6.29.2"
           },
           {
             "name": "undici-types",
             "purl": "",
             "version": "6.21.0"
-          },
-          {
-            "name": "unique-filename",
-            "purl": "",
-            "version": "1.1.1"
-          },
-          {
-            "name": "unique-slug",
-            "purl": "",
-            "version": "2.0.2"
           },
           {
             "name": "universalify",
@@ -4341,7 +4031,7 @@
           {
             "name": "uptime-kuma",
             "purl": "",
-            "version": "2.5.13"
+            "version": "2.5.14"
           },
           {
             "name": "url-parse",
@@ -4516,12 +4206,12 @@
         "freebsd": 230,
         "go": 0,
         "java": 0,
-        "node": 563,
+        "node": 501,
         "php": 0,
         "python": 5,
         "ruby": 0,
         "rust": 0,
-        "total": 798
+        "total": 736
       }
     }
   }
